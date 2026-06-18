@@ -89,7 +89,6 @@ Route files in `app/` stay deliberately thin — they wire features together and
 These were conscious scoping decisions for a time-boxed task rather than oversights:
 
 - **Real persistence** — Replace the in-memory mock data with a real API and manage server state with React Query (caching, optimistic updates, invalidation).
-- **`useEventDetail` hook** — Extract the event detail page's lifted state and handlers into a dedicated hook to thin the route file, matching the pattern used by `useEventFilters`.
 - **Registrations-over-time chart** — Add a time-series chart of registrations using the `registeredAt` field already present on attendees.
 - **Authentication & authorization** — Gate the dashboard behind auth and scope actions to roles.
 - **Tests** — Add unit tests for the pure data-shaping utilities and component tests for the interactive flows (check-in toggle, ticket validation) using a Vitest + React Testing Library setup.
